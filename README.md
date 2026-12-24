@@ -4,9 +4,7 @@ A retro game library with two modes. Normal mode runs emulated games in the brow
 
 ![Home page](docs/home.png)
 
-<!-- live-links -->
 **Project page:** [gitguy268.github.io/retro-zip](https://gitguy268.github.io/retro-zip/) · [retro-zip.vercel.app](https://retro-zip.vercel.app)
-<!-- /live-links -->
 
 ## Install with Homebrew
 
@@ -19,7 +17,6 @@ retro-zip-server     # the browser library at http://127.0.0.1:8642/
 
 The formula includes the pinned EmulatorJS cores and the Doom engine, so it needs no `npm run vendor`.
 
-<!-- run-steps:start -->
 ## Run it locally, step by step
 
 1. **Install [Node.js](https://nodejs.org) 22** or newer.
@@ -47,7 +44,6 @@ The formula includes the pinned EmulatorJS cores and the Doom engine, so it need
    On a Mac you can double-click `start.command` instead of these two steps.
 
 5. **Open <http://127.0.0.1:8642/>** in your browser. Press `Ctrl+C` in the terminal to stop.
-<!-- run-steps:end -->
 
 ## What you can play
 
